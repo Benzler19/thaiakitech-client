@@ -1,0 +1,200 @@
+.StyledCard {
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1), 0px 0px 20px rgba(0, 0, 255, 0.2); /* เพิ่มเงาให้กับ Card */
+  border-left: 2px solid blue; /* เพิ่มเส้นข้างซ้าย */
+  border-radius: 0px; /* ปรับเส้นมุมให้เป็นมุมมน */
+}
+
+.StyledCard > .MuiGrid-container {
+  padding: 10px; /* เพิ่มระยะห่างภายใน Container */
+}
+
+.StyledCard img {
+  width: 100%;
+}
+
+.StyledCard .MuiGrid-item {
+  display: flex;
+  align-items: center;
+}
+
+.StyledCard .MuiDivider-root {
+  margin: 0 10px; /* ปรับระยะห่างของเส้นแบ่ง */
+}
+
+.StyledCard .content {
+  font-size: 1.5rem; /* ปรับขนาดตัวอักษร */
+  color: #333; /* เปลี่ยนสีข้อความ */
+}
+
+.StyledCard .content p {
+  margin: 10px 0; /* ปรับระยะห่างของย่อหน้า */
+}
+
+
+
+#floating-component {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: none;
+}
+
+#floating-component.show {
+  display: block;
+}
+
+.scrolled #floating-component {
+  display: block;
+}
+
+
+.gallery-item {
+  position: relative;
+}
+
+.gallery-item .feature-card {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transition: transform 0.3s ease-in-out;
+}
+
+.gallery-item:hover .feature-card {
+  transform: translateY(-20px);
+}
+@keyframes slideInFromLeft {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+@keyframes slideInFromRight {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.card-animation {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+.slide-in-left {
+  animation-name: slideInFromLeft;
+}
+
+.slide-in-right {
+  animation-name: slideInFromRight;
+}
+/* FeaturesX.css */
+
+@keyframes slideInRightanimation {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slideInRight {
+  animation: slideInRightanimation 1.5s ease-in-out;
+}
+
+@keyframes slideInLeftAnimation {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slideInLeft {
+  animation: slideInLeftAnimation 1.5s ease-in-out;
+}
+@keyframes slideInUpAnimation {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slideInUp {
+  animation: slideInUpAnimation 2s ease-in-out;
+}
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.partner-card.slideInLeft {
+  animation: slideInLeft 1s ease-out;
+}
+@keyframes slideIndown {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slidedown {
+  animation: slideIndown 1s ease-out;
+}
+
+/* Google Fonts */
+/* @import url(https://fonts.googleapis.com/css?family=Anonymous+Pro); */
+
+/* Global */
+
+
+.line-1{
+    font-size: 180%;
+    white-space: nowrap;
+    overflow: hidden;
+    transform: translateY(-50%);    
+}
+
+/* Animation */
+.animation-typingd {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 0.1em solid transparent;
+  animation: typewriteringg 2s steps(44) 1s 1 normal both,
+             blinkTextCurser 700ms steps(44) infinite normal;
+}
+
+@keyframes typewriteringg{
+  from{width: 0;}
+  to{width: 23ch;}
+}
+@keyframes blinkTextCurser{
+  from{border-right-color: black;}
+  to{border-right-color: 'transparent';}
+}
+

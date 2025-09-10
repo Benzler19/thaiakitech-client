@@ -1,0 +1,139 @@
+/* TimelineDemo.css */
+
+/* TimelineDemo.css */
+
+.customized-timeline .p-timeline-event-content {
+    padding: 1rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 4s ease forwards;
+  }
+  
+  .customized-timeline .p-timeline-event-marker {
+    padding: 0;
+    border-radius: 100%;
+    animation: markerSpin 1s infinite linear;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes markerSpin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+.customized-timeline .p-timeline-event-align-end .p-timeline-event-marker {
+    border-color: #607D8B;
+}
+
+.customized-timeline .p-timeline-event-align-end .p-timeline-event-content {
+    box-shadow: none;
+}
+
+.customized-timeline .p-timeline-event-align-end .p-timeline-event-content h4 {
+    color: #607D8B;
+}
+
+.customized-timeline .p-timeline-event-connector {
+    width: 3px;
+    mix-blend-mode: difference; /* ทำให้เส้น Timeline เข้มขึ้นตามพื้นหลัง */
+}
+
+/* ปรับสีพื้นหลังของ Card เป็นสีดำ */
+.p-card {
+    color: black; /* ปรับสีข้อความใน Card เป็นสีขาว */
+}
+
+/* ปรับสีพื้นหลังของ Button ใน Card เป็นสีดำ */
+.p-button-text {
+    color: #fff; /* ปรับสีข้อความใน Button เป็นสีขาว */
+}
+
+/* ปรับสีขอบ Card เป็นสีดำ */
+.p-card {
+    border-color: #000;
+}
+
+
+
+.p-timeline .p-timeline-event-marker.p-timeline-event-marker-top {
+    border-color: #2C93F9;
+}
+
+.p-timeline .p-timeline-event-marker.p-timeline-event-marker-bottom {
+    border-color: #2C93F9;
+}
+
+.p-timeline .p-timeline-event-content {
+    border-color: #2C93F9;
+}
+
+.customized-timeline .p-timeline .p-timeline-event-marker.p-timeline-event-marker-top {
+    border-color: #2C93F9;
+}
+
+.customized-timeline .p-timeline .p-timeline-event-marker.p-timeline-event-marker-bottom {
+    border-color: #ffffff;
+}
+
+.customized-timeline .p-timeline .p-timeline-event-content {
+    border-color: #2C93F9;
+}
+
+.customized-timeline .p-timeline {
+    position: relative;
+}
+/* TimelineDemo.css */
+
+.customized-timeline .p-timeline-event-content {
+  padding: 1rem;
+}
+
+.customized-timeline .p-timeline-event-content .p-card {
+  width: 80%;
+}
+
+.customized-timeline .p-timeline-event-content img {
+  width: 40%;
+  border-radius: 20px;
+}
+
+.customized-timeline .p-timeline-event-marker {
+  padding: 0;
+  border-radius: 20%;
+}
+
+.customized-timeline .p-timeline-event-marker .pi {
+  font-size: 2rem;
+}
+
+
+
+@media screen and (max-width: 991px) {
+  .customized-timeline .p-timeline-event:nth-child(even) {
+      flex-direction: row !important;
+  }
+  .customized-timeline .p-timeline-event:nth-child(even) .p-timeline-event-content {
+      text-align: left !important;
+  }
+  .customized-timeline .p-timeline-event-opposite {
+      flex: 0;
+  }
+  .customized-timeline .p-card {
+      margin-top: 1rem;
+  }
+}
+  

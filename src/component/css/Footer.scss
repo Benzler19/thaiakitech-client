@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap');
+html, body{
+  height: 100%;
+}
+
+
+// Footer variables
+$footerBg: hsl(240, 2%, 10%);
+$footerText: white;
+.container{
+  width: 100%;
+  max-width: 200000px;
+  margin: 0 auto;
+  height: 100%;
+  max-height: 20000px;
+}
+
+.footer{
+  position:relative;
+  margin-top: 300px;
+  padding: 3rem 0;  
+  color: $footerText;
+  background : $footerBg;
+  margin-top: auto;
+  height: 20rem;
+  &__columns{
+    display:flex;
+    justify-content: space-between;
+  }
+  &__col{
+    &-title{
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items:center;
+      justify-content: left;
+      transition: color 0.3s ease; 
+      * ~ span{
+        margin-left: 1rem;
+      }
+      &:hover {
+        color: white; // เปลี่ยนเป็นสีขาวเมื่อ hover
+      }
+    }
+  }
+  a{
+      display: flex;
+      align-items:center;
+    color: rgb(167, 165, 165);
+    text-decoration: none;   
+    transition: color 0.3s ease; 
+      * ~ span{
+        margin-left: 1rem;
+      }
+      &:hover {
+        color: white; // เปลี่ยนเป็นสีขาวเมื่อ hover
+      }
+  }
+  &__nav{
+    &-list{
+      list-style-type: none;
+      display:flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+  }
+  &__copyrights{
+    padding-top: 2rem;
+    margin-top: 0%;
+    border-top: 1px solid rgba(#134470, 0.2);
+    p{
+      display:flex;
+      a{
+        margin-left: 0.5rem;
+      }
+    }
+  }
+  @keyframes parralax{
+    0%{
+     background-position: 260px;
+    }
+    100%{
+     background-position: -10000vw;
+    }
+  }
+  @keyframes moto{
+    0%{
+     transform: translateY(0) rotate(0);
+    }
+    5%{
+     transform: translateY(0) rotate(-5deg);
+    }
+    25%{
+     transform: translateY(60px) rotate(-20deg);
+    }
+    49%{
+     transform: translateY(0) rotate(-1deg);
+    }
+    51%{
+     transform: translateY(0) rotate(1deg);
+    }
+    75%{
+     transform: translateY(60px) rotate(20deg);
+    }
+    80%{
+     transform: translateY(60px) rotate(0deg);
+    }
+    98%{
+     transform: translateY(0) rotate(0);
+    }
+  }
+  @keyframes voiture{
+    0%{
+     transform: rotate(0);
+    }
+    25%{
+     transform: rotate(-5deg);
+    }
+    50%{
+     transform: rotate(0);
+    }
+    75%{
+     transform: rotate(5deg);
+    }
+    100%{
+     transform: rotate(0);
+    }
+  }
+  &__parralax{
+    position:absolute;
+    left:0;
+    top:-300px;
+    height:300px;
+    width: 100%;
+    overflow:hidden;
+    &-premierplan{      
+     background-position: 260px;
+    }
+    &-trees,
+    &-premierplan,
+    &-secondplan{
+      position:absolute;
+      inset: 0;
+      background-repeat: repeat-x;
+      background-position-y: 100% !important;
+      animation: parralax 600s linear infinite;
+    }
+    &-moto{
+      position:absolute;
+      bottom: 80px;
+      left: 50%;
+      margin-left: -250px;
+      height: 200px;
+      width: 150px;
+      background: url(https://i.ibb.co/JCGfFJd/moto-thaiakitech.gif);
+      background-repeat: no-repeat;
+      transform-origin: 50% 80%;
+      animation: moto 5s linear infinite;
+    }
+    &-voiture{
+      position:absolute;
+      bottom: 10px;
+      left: 50%;
+      margin-left: 250px;
+      height: 114px;
+      width: 206px;
+      background: url(https://i.ibb.co/0Qhp4DN/voiture-fumee.gif);
+      background-repeat: no-repeat;
+      animation: voiture 1s linear infinite;
+    }
+    &-trees{
+      background-image: url(https://i.ibb.co/nQM4PGJ/arbres.png);
+      bottom: -60px;
+      animation-duration: 1000s;
+    }
+    &-premierplan{
+      background-image: url(https://i.ibb.co/RQhDWbk/premierplanv3.png);
+      animation-duration: 10000s;
+      //background-position-y: 27px !important;
+    }
+    &-secondplan{
+      background-image: url(https://i.ibb.co/J3TjC4W/second-plan.png);
+      animation-duration: 10000s;
+    }
+  }
+}

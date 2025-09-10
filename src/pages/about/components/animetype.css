@@ -1,0 +1,18 @@
+.animation-typer {
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 0.1em solid transparent;
+    animation: typewritering 2s steps(44) 1s 1 normal both,
+               blinkTextCursers 500ms steps(44) infinite normal;
+               
+  }
+  
+  @keyframes typewritering{
+    from{width: 0;}
+    to{width: 21ch;}
+  }
+  @keyframes blinkTextCursers{
+    from{border-right-color: black;}
+    to{border-right-color: 'transparent';}
+  }

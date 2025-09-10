@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* ปรับความสูงให้เท่ากับความสูงของหน้าจอ */
+    justify-items: center; 
+
+  }
+  .content {
+    text-align: center; /* จัดข้อความให้อยู่กึ่งกลาง */
+    justify-content: center;
+
+  }
+  .swal2-modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center; 
+    height: 18.7rem;
+    width: 35rem;
+
+  }

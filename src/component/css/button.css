@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.btn {
+  cursor: pointer;
+  position: relative;
+  padding: 10px 20px;
+  background: rgb(33, 93, 223);
+  font-size: 15px;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  transition: all 1s;
+  width: 100%; /* ปรับขนาดความกว้าง */
+  height: 40px; /* ปรับขนาดความสูง */
+}
+
+.btn:after,
+.btn:before {
+  content: " ";
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  border: 0px solid Navy;
+  transition: all 0.2s;
+}
+
+.btn:after {
+  top: -1px;
+  left: -1px;
+  border-top: 5px solid black;
+  border-left: 5px solid black;
+}
+
+.btn:before {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 5px solid black;
+  border-right: 5px solid black;
+}
+
+.btn:hover {
+  border-top-right-radius: 0px;
+  border-bottom-left-radius: 0px;
+  background: rgb(33, 93, 223);
+  color: white;
+}
+
+.btn:hover:before,
+.btn:hover:after {
+  width: 105%;
+  height: 115%;
+  border-color: black;
+}
+
+.data-container {
+  background: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

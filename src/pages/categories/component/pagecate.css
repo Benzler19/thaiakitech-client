@@ -1,0 +1,60 @@
+.card {
+    background: #ffffff;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 18px; /* ปรับรูปแบบของขอบเป็นมนูญเสร็จสมบูรณ์ */
+    overflow: hidden; /* เพื่อป้องกันรูปแบบการประกาศแหล่งข้อมูล */
+}
+
+.custom-button {
+    font-size: 16px; /* ปรับขนาด font */
+    padding: 10px 20px; /* ปรับขนาด padding */
+  }
+  .line-1{
+    font-size: 180%;
+    white-space: nowrap;
+    overflow: hidden;
+    transform: translateY(-50%);    
+}
+
+/* Animation */
+.anim-typewriter {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 0.15em solid black;
+  animation: typewriter 2.7s steps(44) 1s 1 normal both,
+             blinkTextCursor 500ms steps(44) infinite normal;
+}
+
+@keyframes typewriter{
+  from{width: 0;}
+  to{width: 16.6ch;}
+}
+@keyframes blinkTextCursor{
+  from{border-right-color: black;}
+  to{border-right-color: transparent;}
+}
+.container{
+  display: inline-block;
+}
+.typed-out{
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 2s steps(20, end) forwards, blinking .8s infinite;
+  font-size: 1.6rem;
+}
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+@keyframes blinking {
+  from { border-color: transparent }
+  to { border-color: black; }
+}
+
+.link-text {
+    color: inherit; /* ใช้สีข้อความเป็นสีประจำของข้อความ */
+    text-decoration: none; /* ไม่มีขีดเส้นใต้ */
+  }
+  
+  

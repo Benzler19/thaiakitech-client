@@ -1,0 +1,87 @@
+.card {
+  display: inline;
+}
+.show-appbar {
+  display: none;
+}
+/* @media (max-width: 900px) {
+  .card {
+    display: none;
+  }
+  .show-appbar {
+    display: inline;
+  }
+}
+@media (max-width: 900px) {
+  .p-toolbar {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+  }
+  .appbar-show {
+    display: none;
+  }
+} */
+/* .appbar-show {
+  display: block;
+}   */
+@keyframes rotateAnimation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate {
+  animation: rotateAnimation 5s infinite linear;
+  width: 100px;
+  height: 100px;
+  background-color: #007bff;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+
+.dark-mode {
+  background-color: #333;
+  color: white;
+}
+
+.dark-mode .p-toolbar {
+  background-color: #222;
+  color: white;
+}
+
+.dark-mode .p-toolbar-group-right > div > span {
+  color: white !important;
+}
+
+.dark-mode .p-menu-list {
+  background-color: #333 !important;
+}
+
+.dark-mode .p-menuitem-text {
+  color: white !important;
+}
+
+.dark-mode .p-toolbar-button {
+  color: white !important;
+}
+
+.dark-mode .p-toolbar-group-right > .p-toolbar-separator {
+  background-color: #444 !important;
+}
+
+.dark-mode .card {
+  background-color: #222;
+  color: white;
+}
+
+.dark-mode .p-card-header,
+.dark-mode .p-card-footer {
+  background-color: #333;
+  color: white;
+}

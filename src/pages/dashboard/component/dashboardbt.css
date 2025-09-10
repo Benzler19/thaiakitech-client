@@ -1,0 +1,147 @@
+/* <!-- HTML !-->
+<button class="button-32" role="button">Button 32</button> */
+
+/* CSS */
+.button-32 {
+  background-color: #fff000;
+  border-radius: 12px;
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px 15px;
+  text-align: center;
+  transition: 200ms;
+  width: auto;
+  box-sizing: border-box;
+  border: 0;
+  font-size: 16px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.button-32:not(:disabled):hover,
+.button-32:not(:disabled):focus {
+  outline: 0;
+  background: #f4e603;
+  box-shadow: 0 0 0 2px rgba(0,0,0,.2), 0 3px 8px 0 rgba(0,0,0,.15);
+}
+
+.button-32:disabled {
+  filter: saturate(0.2) opacity(0.5);
+  -webkit-filter: saturate(0.2) opacity(0.5);
+  cursor: not-allowed;
+}
+
+.card {
+  background: #ffffff;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 18px; /* ปรับรูปแบบของขอบเป็นมนูญเสร็จสมบูรณ์ */
+  overflow: hidden; /* เพื่อป้องกันรูปแบบการประกาศแหล่งข้อมูล */
+}
+
+.custom-button {
+  font-size: 16px; /* ปรับขนาด font */
+  padding: 10px 20px; /* ปรับขนาด padding */
+}
+.line-1{
+  font-size: 180%;
+  white-space: nowrap;
+  overflow: hidden;
+  transform: translateY(-50%);    
+}
+
+/* Animation */
+.anim-typewriter {
+display: inline-block;
+white-space: nowrap;
+overflow: hidden;
+border-right: 0.15em solid black;
+animation: typewriter 2.7s steps(44) 1s 1 normal both,
+           blinkTextCursor 500ms steps(44) infinite normal;
+}
+
+@keyframes typewriter{
+from{width: 0;}
+to{width: 16.6ch;}
+}
+@keyframes blinkTextCursor{
+from{border-right-color: black;}
+to{border-right-color: transparent;}
+}
+.container{
+display: inline-block;
+}
+.typed-out{
+overflow: hidden;
+white-space: nowrap;
+animation: typing 2s steps(20, end) forwards, blinking .8s infinite;
+font-size: 1.6rem;
+}
+@keyframes typing {
+from { width: 0 }
+to { width: 100% }
+}
+@keyframes blinking {
+from { border-color: transparent }
+to { border-color: black; }
+}
+
+.link-text {
+  color: inherit; /* ใช้สีข้อความเป็นสีประจำของข้อความ */
+  text-decoration: none; /* ไม่มีขีดเส้นใต้ */
+}
+
+
+
+@keyframes slideInRightanimation {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slideInRight {
+  animation: slideInRightanimation 1.5s ease-in-out;
+}
+
+@keyframes slideInLeftAnimation {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+
+.slideInLeft {
+  animation: slideInLeftAnimation 1.5s ease-in-out;
+}
+
+
+.animation-type {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 0.1em solid transparent;
+  animation: typewritering 2s steps(44) 1s 1 normal both,
+             blinkTextCursers 500ms steps(44) infinite normal;
+             
+}
+
+@keyframes typewritering{
+  from{width: 0;}
+  to{width: 21ch;}
+}
+@keyframes blinkTextCursers{
+  from{border-right-color: black;}
+  to{border-right-color: 'transparent';}
+}
+
